@@ -11,6 +11,9 @@ test_out.txt
 *.html
 modal_text.txt
 
+# Environment variables
+.env
+
 # Virtual Environments
 venv/
 env/
