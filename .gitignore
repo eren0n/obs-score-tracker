@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Project specific files to ignore
+last_grades.json
+telegram_chat_id.txt
+test_out.txt
+*.png
+*.html
+modal_text.txt
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Development Scripts
+dump_iframe.py
+dump_modal.py
+login_test.py
+test_istatistik.py
